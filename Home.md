@@ -1,3 +1,5 @@
 # CppUnitX Wiki
 
+[![Build status](https://dev.azure.com/kazssym/cppunitx/_apis/build/status/vx68k.cppunitx?branchName=master)](https://dev.azure.com/kazssym/cppunitx/_build/latest?definitionId=2&branchName=master)
+
   - Test suite as a loadable module.
