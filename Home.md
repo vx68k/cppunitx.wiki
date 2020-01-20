@@ -1,1 +1,1 @@
-Welcome to the cppunitx wiki!
+# CppUnitX Wiki
