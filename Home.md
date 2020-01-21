@@ -5,3 +5,4 @@
 ## Concepts
 
   - Test suite as a loadable module.
+  - Minimum macro tricks.
