@@ -5,4 +5,5 @@
 ## Concepts
 
   - Test suite as a loadable module.
-  - Minimum macro tricks.
+  - No macro *abuse*.
+  - Easy integration with CI tools.
