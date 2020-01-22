@@ -8,6 +8,6 @@ See the [`README` file](https://github.com/vx68k/cppunitx/blob/master/README.md)
 
 ## Concepts
 
-  - Test suite as a loadable module.
   - No macro *abuse*.
+  - Test suite as a loadable module.
   - Easy integration with CI tools.
