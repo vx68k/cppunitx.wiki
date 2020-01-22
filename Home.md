@@ -16,3 +16,7 @@ This work is still in progress and *not ready for production use* yet.
   - No macro *abuse*.
   - Test suite as a loadable module.
   - Easy integration with common CI tools.
+
+## Wiki contents
+
+  - [References](References).
