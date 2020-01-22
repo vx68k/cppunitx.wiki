@@ -6,6 +6,11 @@
 
 See the [`README` file](https://github.com/vx68k/cppunitx/blob/master/README.md) about CppUnitX.
 
+## Status
+
+This work is still in progress and *not ready for production use* yet.
+**Do not expect it will be available very soon** but your interests will help speed up its progress.
+
 ## Concepts
 
   - No macro *abuse*.
