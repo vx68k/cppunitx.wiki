@@ -4,7 +4,7 @@
 
 > Tired of using macros to specify test cases for C++? Then, CppUnitX is for you.
 
-See the [`README` file](https://github.com/vx68k/cppunitx/blob/master/README.md) about CppUnitX.
+See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) about CppUnitX.
 
 ## Status
 
