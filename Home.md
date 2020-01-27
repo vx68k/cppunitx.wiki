@@ -17,7 +17,7 @@ This work is still in progress and *not ready for production use* yet.
   - Test suite as a loadable module.
   - Easy integration with common CI tools.
 
-## Example
+## Sketchy example
 
 ```c++
 class MyTestFixture
