@@ -17,6 +17,19 @@ This work is still in progress and *not ready for production use* yet.
   - Test suite as a loadable module.
   - Easy integration with common CI tools.
 
+## Example
+
+```c++
+class MyTestFixture
+{
+    Before setUp {[this]() {
+    }};
+
+    Test testOne {"testOne", [this]() {
+    }};
+};
+```
+
 ## Wiki contents
 
   - [References](References).
