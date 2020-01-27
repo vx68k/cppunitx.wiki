@@ -28,6 +28,8 @@ class MyTestFixture
     Test testOne {"testOne", [this]() {
     }};
 };
+
+TestRegistrant<MyTestFixture> tests {"tests"};
 ```
 
 ## Wiki contents
