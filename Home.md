@@ -37,7 +37,7 @@ TestRegistrant<MyTestFixture> tests {"tests"};
 ## What's wrong with macros?
 
  1. Macros can confuse syntax analysis and sometimes make it hard to statically detect errors.
- 2. Macro names do ignore C++ namespaces.
+ 2. Macro names are *intrusive* to C++ namespaces.
 
 ## Wiki contents
 
