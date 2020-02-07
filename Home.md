@@ -1,10 +1,10 @@
-# CppUnitX Wiki
+# Wiki of C++UnitX
 
 [![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
 
-> Tired of using macros to specify test cases for C++? Then, CppUnitX is for you.
+> Tired of using macros to specify test cases for C++? Then, C++UnitX is for you.
 
-See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about CppUnitX.
+See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++UnitX.
 
 [Home page]: https://www.vx68k.org/cppunitx
 
