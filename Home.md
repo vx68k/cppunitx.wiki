@@ -1,4 +1,4 @@
-# Wiki of C++UnitX
+# Wiki of C++Unit­X
 
 [![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
 
