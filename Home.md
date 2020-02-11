@@ -24,10 +24,14 @@ This work is still in progress and *not ready for production use* yet.
 ```c++
 class MyTestFixture
 {
+    unique_ptr<int> x;
+
     Before setUp {[this]() {
+        x.reset(new int());
     }};
 
     Test testOne {"testOne", [this]() {
+        assertNotNull(x);
     }};
 };
 
