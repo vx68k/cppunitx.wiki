@@ -27,12 +27,12 @@ class MyTestFixture
     unique_ptr<int> x;
 
     Before setUp {[this]() {
-        x.reset(new int());
-    }};
+            x.reset(new int());
+        }};
 
     Test testOne {"testOne", [this]() {
-        assertNotNull(x);
-    }};
+            assertNotNull(x);
+        }};
 };
 
 TestRegistrant<MyTestFixture> tests {"tests"};
