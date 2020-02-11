@@ -26,7 +26,7 @@ class MyTestFixture
 {
     unique_ptr<int> x;
 
-    Before setUp {[this]() {
+    BeforeTest setUp {[this]() {
             x.reset(new int());
         }};
 
