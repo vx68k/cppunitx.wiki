@@ -52,6 +52,10 @@ TestRegistrant<MyTestFixture> tests {"tests"};
  1. Macros can confuse syntax analysis and sometimes make it hard to statically detect errors.
  2. Macro names are *intrusive* to C++ namespaces.
 
+## See also
+
+  - [Azure DevOps project](https://dev.azure.com/kazssym/CppUnitX).
+
 ## Wiki contents
 
   - [References](References).
