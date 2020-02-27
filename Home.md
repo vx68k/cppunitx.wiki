@@ -4,6 +4,11 @@
 
 > Tired of using macros to specify test cases for C++? Then, C++Unit­X is for you.
 
+
+## About this repository
+
+This repository contains the source code of C++Unit­X.
+
 See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++Unit­X.
 
 [Home page]: https://www.vx68k.org/cppunitx
