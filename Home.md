@@ -2,15 +2,13 @@
 
 [![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
 
-## About this repository
-
 This repository contains the source code of C++Unit­X.
 
 See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++Unit­X.
 
 [Home page]: https://www.vx68k.org/cppunitx
 
-## Status
+# Status
 
 This work is still in progress and *not ready for production use* yet.
 **Do not expect it will be available very soon** but your interests will help speed up its progress.
