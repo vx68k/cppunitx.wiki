@@ -48,7 +48,7 @@ TestRegistrant<MyTestFixture> tests {"tests"};
 
 ## Signing
 
-An official source code package contains a `SHA256SUMS` file of signed by the author's key.
+An official source code package contains a `SHA256SUMS` file signed by the author's key.
 
 You should be able to check the package integrity as follows:
 
