@@ -57,6 +57,7 @@ You should be able to check the package integrity as follows:
 
   - [Azure DevOps project](https://dev.azure.com/kazssym/CppUnitX).
 
-## Wiki contents
+# Wiki contents
 
+  - [Motivation](Motivation).
   - [References](References).
