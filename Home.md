@@ -13,7 +13,11 @@ This work is still in progress and *not ready for production use* yet.
 
 [![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
 
-## Features (intended)
+## See also
+
+  - [Azure DevOps project](https://dev.azure.com/kazssym/CppUnitX).
+
+# Features (intended)
 
   - No macro *abuse*.
   - Test suite as a loadable module.
@@ -50,10 +54,6 @@ You should be able to check the package integrity as follows:
 
  1. Run `gpg -v SHA256SUMS.asc` and
  2. Run `sha256sum -c SHA256SUMS`.
-
-## See also
-
-  - [Azure DevOps project](https://dev.azure.com/kazssym/CppUnitX).
 
 # Wiki contents
 
