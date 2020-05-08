@@ -4,6 +4,8 @@ This repository contains the source code of C++Unit­X.
 
 See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++Unit­X.
 
+C++Unit­X is designed from scratch to make it easy to write and maintain test cases for C++ (and C) programs by taking advantage of lambda expressions introduced by C++11.
+
 [Home page]: https://www.vx68k.org/cppunitx
 
 # Status
