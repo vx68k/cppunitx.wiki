@@ -1,10 +1,10 @@
-> Tired of using macros to specify test cases for C++? Then, C++Unit­X is for you.
+> Tired of using macros to specify test cases for C++? Then, C++Unit​X is for you.
 
 This repository contains the source code of C++Unit​X.
 
-See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++Unit​X.
-
 C++Unit​X is designed from scratch to make it easy to write and maintain test cases for C++ (and C) programs by making use of lambda expressions introduced in C++11.
+
+See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) and the [home page][] for more information about C++Unit​X.
 
 [Home page]: https://www.vx68k.org/cppunitx
 
