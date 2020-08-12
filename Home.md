@@ -61,4 +61,5 @@ You should be able to check the package integrity as follows:
 # Wiki contents
 
   - [Motivation](Motivation).
+  - [Goals](Goals).
   - [References](References).
