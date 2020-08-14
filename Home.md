@@ -44,7 +44,7 @@ class MyTestFixture
     };
 };
 
-TestRegistrant<MyTestFixture> tests {"tests"};
+TestCase<MyTestFixture> tests {"tests"};
 ```
 
 ## Signing
