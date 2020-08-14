@@ -1,2 +1,0 @@
-  - Ease of use.
-  - Integration with major build pipelines.
