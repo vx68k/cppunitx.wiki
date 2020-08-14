@@ -61,4 +61,4 @@ You should be able to check the package integrity as follows:
 # Wiki contents
 
   - [Background](Background).
-  - [References](References).
+  - [Links](Links).
