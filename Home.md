@@ -11,7 +11,7 @@ See the [README file](https://github.com/vx68k/cppunitx/blob/master/README.md) a
 This work is still in progress and *not ready for production use* yet.
 **Do not expect it will be available very soon** but your interests will help speed up its progress.
 
-[![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&jobName=Build)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
+[![(Build status)](https://dev.azure.com/kazssym/CppUnitX/_apis/build/status/vx68k.cppunitx?branchName=master&stageName=Default)](https://dev.azure.com/kazssym/CppUnitX/_build/latest?definitionId=2&branchName=master)
 [![(Documentation status)](https://readthedocs.org/projects/cppunitx/badge/?version=latest)](https://cppunitx.readthedocs.io/en/latest/?badge=latest)
 
 ## See also
